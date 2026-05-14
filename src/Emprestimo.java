@@ -9,15 +9,8 @@ public class Emprestimo {
         this.data = data;
     }
 
-    public Usuario getUsuario() {
-        return usuario;
-    }
-
-    public Livro getLivro() {
-        return livro;
-    }
-
-    public String getData() {
-        return data;
+    @Override
+    public String toString() {
+        return "Usuário: " + usuario.getNome() + " | Livro: " + livro.getTitulo() + " | Data: " + data;
     }
 }

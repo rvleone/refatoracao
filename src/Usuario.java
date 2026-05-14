@@ -13,14 +13,6 @@ public class Usuario {
         return nome;
     }
 
-    public int getIdade() {
-        return idade;
-    }
-
-    public String getEmail() {
-        return email;
-    }
-
     public void enviarEmail(String mensagem) {
         System.out.println("Enviando e-mail para " + email + ": " + mensagem);
     }

@@ -8,34 +8,23 @@ public class Livro {
         this.titulo = titulo;
         this.autor = autor;
         this.ano = ano;
-        this.disponivel = true;
+        this.disponivel = true; // Por padrão, um livro novo está disponível
     }
 
     public String getTitulo() {
         return titulo;
     }
 
-    public String getAutor() {
-        return autor;
-    }
-
-    public int getAno() {
-        return ano;
-    }
-
     public boolean isDisponivel() {
         return disponivel;
     }
 
-    // Move Method / Tell, Don't Ask: 
-    // Em vez de a Biblioteca modificar 'disponivel' diretamente, o Livro gerencia seu próprio estado.
-    public void emprestar() {
-        if (disponivel) {
-            disponivel = false;
-        }
+    public void setDisponivel(boolean disponivel) {
+        this.disponivel = disponivel;
     }
 
-    public void devolver() {
-        disponivel = true;
+    @Override
+    public String toString() {
+        return titulo + " - " + autor + " (" + ano + ")";
     }
 }
